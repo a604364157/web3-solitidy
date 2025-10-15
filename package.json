@@ -1,0 +1,22 @@
+{
+    "name": "web3-solitidy",
+    "version": "1.0.0",
+    "type": "module",
+    "scripts": {
+        "compile": "pnpm hardhat compile",
+        "test": "pnpm hardhat test solitidy",
+        "test-t": "pnpm hardhat test solitidy",
+        "start": "pnpm hardhat node",
+        "deploy": "node scripts/deploy.ts",
+        "console": "pnpm hardhat console --network localhost"
+    },
+    "devDependencies": {
+        "@nomicfoundation/hardhat-ignition": "^3.0.0",
+        "@nomicfoundation/hardhat-toolbox-viem": "^5.0.0",
+        "@types/node": "^22.8.5",
+        "forge-std": "git+https://github.com/foundry-rs/forge-std.git",
+        "hardhat": "^3.0.7",
+        "typescript": "~5.8.0",
+        "viem": "^2.30.0"
+    }
+}
